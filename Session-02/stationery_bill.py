@@ -50,7 +50,6 @@ discounted_amount = subtotal - discount_amount
 
 gst_amount = discounted_amount * gst_rate
 
-# Recalculate final bill
 final_bill = discounted_amount + gst_amount
 print("Updated Final Bill:", final_bill)
 
